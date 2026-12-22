@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CsTi - Consultoria e Serviços em Tecnologia</title>
+  <meta name="description" content="A CsTi cuida da tecnologia da sua empresa para você não parar. Suporte técnico ágil, redes, servidores, segurança digital, backup e consultoria em TI." />
+
+  <meta name="siteName" content="CsTi - Consultoria e Serviços em Tecnologia" />
+  <meta name="siteDescription" content="Suporte técnico, redes, servidores, segurança digital, backup e consultoria em TI para empresas." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="CsTi - Consultoria e Serviços em Tecnologia" />
+  <meta property="og:title" content="CsTi - Consultoria e Serviços em Tecnologia" />
+  <meta property="og:description" content="Suporte técnico, redes, servidores, segurança digital, backup e consultoria em TI para empresas." />
+  <meta property="og:url" content="https://csti-tecnologia.netlify.app/" />
+  <link rel="canonical" href="https://csti-tecnologia.netlify.app/" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/assets/site.css" />
+  <script src="/assets/site.js" defer></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-electric-500 selection:text-white">
+
+  <!-- ==================== 1. NAVEGAÇÃO FIXA (NAVBAR) ==================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-navy-950/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="#inicio" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-electric-400 to-electric-600 flex items-center justify-center shadow-lg shadow-electric-500/20 group-hover:scale-105 transition-transform">
+            <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-xl font-extrabold tracking-tight text-white leading-none">
+              Cs<span class="text-electric-400">Ti</span>
+            </span>
+            <span class="text-[10px] sm:text-xs text-slate-300 font-medium tracking-wide mt-0.5">
+              Consultoria e Serviços em Tecnologia
+            </span>
+          </div>
+        </a>
+
+        <!-- Links Desktop -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="#inicio" class="text-sm font-medium text-slate-200 hover:text-electric-400 transition-colors">Início</a>
+          <a href="#servicos" class="text-sm font-medium text-slate-200 hover:text-electric-400 transition-colors">Serviços</a>
+          <a href="#sobre" class="text-sm font-medium text-slate-200 hover:text-electric-400 transition-colors">Sobre Nós</a>
+          <a href="#contato" class="text-sm font-medium text-slate-200 hover:text-electric-400 transition-colors">Contato</a>
+          <a href="https://wa.me/5585981957768?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20os%20servi%C3%A7os%20da%20CsTi."
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-electric-500 hover:bg-electric-400 text-navy-950 font-semibold text-sm transition-all shadow-md shadow-electric-500/20">
+            Falar com Especialista
+          </a>
+        </nav>
+
+        <!-- Botão Menu Mobile -->
+        <button id="menu-toggle" type="button" aria-label="Menu" aria-controls="mobile-menu" aria-expanded="false"
+                class="md:hidden inline-flex items-center justify-center p-2.5 rounded-lg text-slate-200 hover:text-white hover:bg-white/10 transition-colors">
+          <svg id="icon-open" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-t border-white/10 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+      <a href="#inicio" class="mobile-link block px-4 py-3 rounded-lg text-slate-100 hover:bg-white/10 font-medium">Início</a>
+      <a href="#servicos" class="mobile-link block px-4 py-3 rounded-lg text-slate-100 hover:bg-white/10 font-medium">Serviços</a>
+      <a href="#sobre" class="mobile-link block px-4 py-3 rounded-lg text-slate-100 hover:bg-white/10 font-medium">Sobre Nós</a>
+      <a href="#contato" class="mobile-link block px-4 py-3 rounded-lg text-slate-100 hover:bg-white/10 font-medium">Contato</a>
+      <a href="https://wa.me/5585981957768?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20para%20minha%20empresa."
+         target="_blank" rel="noopener noreferrer"
+         class="mobile-link block mt-3 text-center px-4 py-3 rounded-lg bg-electric-500 text-navy-950 font-semibold">
+        Falar no WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 2. INÍCIO (HERO SECTION) ==================== -->
+    <section id="inicio" class="relative pt-32 pb-20 sm:pt-40 sm:pb-28 bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white overflow-hidden">
+      <!-- Efeito de grade e brilho sutil -->
+      <div class="absolute inset-0 hero-grid opacity-70 pointer-events-none"></div>
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-electric-500/20 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-electric-400/30 text-electric-400 text-xs sm:text-sm font-medium mb-6">
+            <span class="w-2 h-2 rounded-full bg-electric-400 animate-pulse"></span>
+            Soluções em TI sob medida para empresas
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+            TI que <span class="text-transparent bg-clip-text bg-gradient-to-r from-electric-400 to-cyan-200">Impulsiona</span> o Seu Negócio
+          </h1>
+
+          <p class="mt-6 text-lg sm:text-xl text-slate-300 leading-relaxed">
+            A <strong class="text-white font-semibold">CsTi</strong> cuida da tecnologia da sua empresa para ela não parar.
+            Oferecemos suporte técnico ágil, estruturação de redes, segurança digital, backup e consultoria estratégica para você focar no que importa: crescer.
+          </p>
+
+          <!-- Botões de Ação -->
+          <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a href="https://wa.me/5585981957768?text=Ol%C3%A1!%20Quero%20solicitar%20uma%20avalia%C3%A7%C3%A3o%20de%20TI%20para%20minha%20empresa."
+               target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-electric-500 hover:bg-electric-400 text-navy-950 font-bold text-base shadow-lg shadow-electric-500/25 transition-all hover:-translate-y-0.5">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M20.52 3.48A11.82 11.82 0 0012.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.31-1.65a11.86 11.86 0 005.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.06 21.8h-.01a9.86 9.86 0 01-5.02-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.84 9.84 0 01-1.51-5.25c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 012.89 6.99c0 5.45-4.44 9.88-9.89 9.88zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+              </svg>
+              Solicitar Avaliação no WhatsApp
+            </a>
+
+            <a href="#servicos"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-base transition-all">
+              Conhecer Serviços
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SERVIÇOS ==================== -->
+    <section id="servicos" class="py-20 sm:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16 fade-in-up">
+          <span class="text-electric-600 font-semibold text-sm uppercase tracking-wider">O que fazemos</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-navy-950 tracking-tight">
+            Nossos Serviços em Tecnologia
+          </h2>
+          <p class="mt-4 text-slate-600 text-lg">
+            Eliminamos as dores de cabeça técnicas do dia a dia para que sua equipe trabalhe com velocidade, estabilidade e segurança.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Card 1: Suporte Técnico -->
+          <div class="fade-in-up bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-electric-400/50 transition-all duration-300 group flex flex-col">
+            <div class="w-14 h-14 rounded-xl bg-navy-900 text-electric-400 flex items-center justify-center mb-6 group-hover:bg-electric-500 group-hover:text-white transition-colors">
+              <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437l1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-navy-950 mb-3">
+              Suporte Técnico e Manutenção Preventiva
+            </h3>
+            <p class="text-slate-600 text-sm leading-relaxed flex-1">
+              Atendimento ágil remoto e presencial para manter equipamentos e sistemas sempre funcionando, evitando paradas inesperadas na sua operação.
+            </p>
+          </div>
+
+          <!-- Card 2: Redes e Servidores -->
+          <div class="fade-in-up bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-electric-400/50 transition-all duration-300 group flex flex-col">
+            <div class="w-14 h-14 rounded-xl bg-navy-900 text-electric-400 flex items-center justify-center mb-6 group-hover:bg-electric-500 group-hover:text-white transition-colors">
+              <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 14.25h13.5m-13.5 0a3 3 0 01-3-3m3 3a3 3 0 100 6h13.5a3 3 0 100-6m-16.5-3a3 3 0 013-3h13.5a3 3 0 013 3m-19.5 0a4.5 4.5 0 01.9-2.7L5.737 5.1a3.375 3.375 0 012.7-1.35h7.126c1.062 0 2.062.5 2.7 1.35l2.587 3.45a4.5 4.5 0 01.9 2.7m0 0a3 3 0 01-3 3m0 3h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008zm-3 6h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-navy-950 mb-3">
+              Redes e Servidores
+            </h3>
+            <p class="text-slate-600 text-sm leading-relaxed flex-1">
+              Estruturação, organização de cabeamento, Wi-Fi corporativo estável e gestão completa de servidores para uma conexão rápida e sem quedas.
+            </p>
+          </div>
+
+          <!-- Card 3: Segurança Digital e Backup -->
+          <div class="fade-in-up bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-electric-400/50 transition-all duration-300 group flex flex-col">
+            <div class="w-14 h-14 rounded-xl bg-navy-900 text-electric-400 flex items-center justify-center mb-6 group-hover:bg-electric-500 group-hover:text-white transition-colors">
+              <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-navy-950 mb-3">
+              Segurança Digital e Backup
+            </h3>
+            <p class="text-slate-600 text-sm leading-relaxed flex-1">
+              Proteção contra ameaças, firewall e rotinas de backup automatizadas para blindar os dados críticos da sua empresa contra perdas e ataques.
+            </p>
+          </div>
+
+          <!-- Card 4: Consultoria em Tecnologia -->
+          <div class="fade-in-up bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-electric-400/50 transition-all duration-300 group flex flex-col">
+            <div class="w-14 h-14 rounded-xl bg-navy-900 text-electric-400 flex items-center justify-center mb-6 group-hover:bg-electric-500 group-hover:text-white transition-colors">
+              <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5m.75-9l3-3 2.148 2.148A12.061 12.061 0 0116.5 7.605" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-navy-950 mb-3">
+              Consultoria em Tecnologia
+            </h3>
+            <p class="text-slate-600 text-sm leading-relaxed flex-1">
+              Orientação estratégica para compra de equipamentos, softwares, computação em nuvem e modernização com foco em economia e resultado.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SOBRE NÓS ==================== -->
+    <section id="sobre" class="py-20 sm:py-24 bg-white border-y border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- Texto Principal -->
+          <div class="lg:col-span-6 fade-in-up">
+            <span class="text-electric-600 font-semibold text-sm uppercase tracking-wider">Sobre Nós</span>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-navy-950 tracking-tight">
+              Tecnologia clara, próxima e feita para o seu negócio crescer
+            </h2>
+            <p class="mt-5 text-slate-600 text-lg leading-relaxed">
+              A <strong class="text-navy-900">CsTi - Consultoria e Serviços em Tecnologia</strong> nasceu com um propósito simples: ser o parceiro de confiança que resolve os desafios tecnológicos da sua empresa sem complicação.
+            </p>
+            <p class="mt-4 text-slate-600 leading-relaxed">
+              Acreditamos que você não precisa entender de termos técnicos para tomar boas decisões. Por isso, falamos a sua língua, atuamos de forma preventiva e desenhamos soluções sob medida para a realidade e o orçamento de cada cliente.
+            </p>
+          </div>
+
+          <!-- 3 Diferenciais em Destaque -->
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-5 fade-in-up">
+            <div class="flex items-start gap-4 p-5 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-electric-400/50 transition-colors">
+              <div class="w-11 h-11 rounded-xl bg-electric-500/15 text-electric-600 flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-navy-950">Atendimento Ágil</h3>
+                <p class="mt-1 text-sm text-slate-600">Resposta rápida e suporte remoto ou presencial para reduzir ao máximo o tempo de parada.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-5 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-electric-400/50 transition-colors">
+              <div class="w-11 h-11 rounded-xl bg-electric-500/15 text-electric-600 flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m0-10.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.75c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.57-.598-3.75h-.152c-3.196 0-6.1-1.249-8.25-3.286zm0 13.036h.008v.008H12v-.008z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-navy-950">Foco em Prevenção</h3>
+                <p class="mt-1 text-sm text-slate-600">Agimos antes que o problema aconteça, com manutenção programada, segurança e backups ativos.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-5 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-electric-400/50 transition-colors">
+              <div class="w-11 h-11 rounded-xl bg-electric-500/15 text-electric-600 flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 9.75a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375m-13.5 3.01c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.184-4.183a1.14 1.14 0 01.778-.332 48.294 48.294 0 005.83-.498c1.585-.233 2.708-1.626 2.708-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-navy-950">Linguagem Simples</h3>
+                <p class="mt-1 text-sm text-slate-600">Sem enrolação técnica: explicamos cada diagnóstico e solução de forma clara e transparente.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. CONTATO ==================== -->
+    <section id="contato" class="py-20 sm:py-24 bg-navy-950 text-white relative overflow-hidden">
+      <div class="absolute inset-0 hero-grid opacity-40 pointer-events-none"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <!-- Informações e CTA WhatsApp -->
+          <div class="lg:col-span-5 fade-in-up">
+            <span class="text-electric-400 font-semibold text-sm uppercase tracking-wider">Fale Conosco</span>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">
+              Pronto para ter uma TI que realmente funciona?
+            </h2>
+            <p class="mt-4 text-slate-300 text-lg leading-relaxed">
+              Entre em contato agora mesmo para agendar uma avaliação da infraestrutura da sua empresa ou tirar dúvidas sobre nossos serviços.
+            </p>
+
+            <!-- Botão Verde Estilizado WhatsApp -->
+            <div class="mt-8">
+              <a href="https://wa.me/5585981957768?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20CsTi%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
+                 target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white font-bold text-base shadow-lg shadow-emerald-500/25 transition-all hover:-translate-y-0.5 w-full sm:w-auto">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M20.52 3.48A11.82 11.82 0 0012.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.31-1.65a11.86 11.86 0 005.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.06 21.8h-.01a9.86 9.86 0 01-5.02-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.84 9.84 0 01-1.51-5.25c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 012.89 6.99c0 5.45-4.44 9.88-9.89 9.88zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+                </svg>
+                Chamar no WhatsApp
+              </a>
+            </div>
+
+            <!-- Dados de Contato -->
+            <div class="mt-10 space-y-4 text-slate-300 text-sm">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center text-electric-400">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                  </svg>
+                </div>
+                <a href="mailto:filipecatter@hotmail.com" class="hover:text-electric-400 transition-colors">filipecatter@hotmail.com</a>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center text-electric-400">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                  </svg>
+                </div>
+                <a href="https://wa.me/5585981957768" target="_blank" rel="noopener noreferrer" class="hover:text-electric-400 transition-colors">(85) 98195-7768</a>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center text-electric-400">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <span>Atendimento Comercial: Seg. a Sex., 08h às 18h</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulário de Contato -->
+          <div class="lg:col-span-7 fade-in-up">
+            <div class="bg-navy-900/90 border border-white/10 rounded-2xl p-6 sm:p-8 shadow-2xl">
+              <h3 class="text-xl font-bold text-white mb-6">Envie uma mensagem</h3>
+
+              <form id="contact-form" name="contato" method="POST" action="/obrigado/"
+                    data-netlify="true" netlify-honeypot="bot-field" class="space-y-5">
+                <input type="hidden" name="form-name" value="contato" />
+                <p hidden><label>Deixe este campo vazio <input name="bot-field" autocomplete="off" /></label></p>
+                <div>
+                  <label for="nome" class="block text-sm font-medium text-slate-300 mb-1.5">Nome completo</label>
+                  <input type="text" id="nome" name="nome" required placeholder="Seu nome"
+                         class="w-full px-4 py-3 rounded-xl bg-navy-950 border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-electric-500 focus:border-transparent transition-all" />
+                </div>
+
+                <div>
+                  <label for="email" class="block text-sm font-medium text-slate-300 mb-1.5">E-mail corporativo ou pessoal</label>
+                  <input type="email" id="email" name="email" required placeholder="voce@suaempresa.com.br"
+                         class="w-full px-4 py-3 rounded-xl bg-navy-950 border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-electric-500 focus:border-transparent transition-all" />
+                </div>
+
+                <div>
+                  <label for="mensagem" class="block text-sm font-medium text-slate-300 mb-1.5">Como podemos ajudar?</label>
+                  <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Conte brevemente sobre sua necessidade..."
+                            class="w-full px-4 py-3 rounded-xl bg-navy-950 border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-electric-500 focus:border-transparent transition-all resize-none"></textarea>
+                </div>
+
+                <button type="submit"
+                        class="w-full py-3.5 px-6 rounded-xl bg-electric-500 hover:bg-electric-400 text-navy-950 font-bold text-base transition-all shadow-lg shadow-electric-500/20 disabled:opacity-60 disabled:cursor-wait">
+                  Enviar Mensagem
+                </button>
+              </form>
+
+              <div role="status" aria-atomic="true">
+                <p id="form-success" class="hidden mt-5 p-4 rounded-xl bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-sm font-medium">
+                  Mensagem enviada com sucesso! Em breve a equipe da CsTi entrará em contato.
+                </p>
+                <p id="form-error" class="hidden mt-5 p-4 rounded-xl bg-red-500/15 border border-red-400/40 text-red-200 text-sm font-medium">
+                  Não foi possível enviar a mensagem. Tente novamente ou fale conosco pelo WhatsApp.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 6. RODAPÉ (FOOTER) ==================== -->
+  <footer class="bg-navy-950 border-t border-white/10 text-slate-400 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-center sm:text-left">
+        © 2026 <strong class="text-white">CsTi</strong> - Consultoria e Serviços em Tecnologia. Todos os direitos reservados.
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-6 text-sm">
+        <a href="#inicio" class="hover:text-electric-400 transition-colors">Início</a>
+        <a href="#servicos" class="hover:text-electric-400 transition-colors">Serviços</a>
+        <a href="#sobre" class="hover:text-electric-400 transition-colors">Sobre Nós</a>
+        <a href="#contato" class="hover:text-electric-400 transition-colors">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante do WhatsApp -->
+  <a href="https://wa.me/5585981957768?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20a%20CsTi."
+     target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp"
+     class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white shadow-xl shadow-emerald-900/40 flex items-center justify-center transition-transform hover:scale-110">
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M20.52 3.48A11.82 11.82 0 0012.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.31-1.65a11.86 11.86 0 005.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.06 21.8h-.01a9.86 9.86 0 01-5.02-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.84 9.84 0 01-1.51-5.25c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 012.89 6.99c0 5.45-4.44 9.88-9.89 9.88zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+    </svg>
+  </a>
+
+</body>
+</html>
