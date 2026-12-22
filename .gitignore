@@ -1,0 +1,5 @@
+node_modules/
+public/assets/site.css
+
+# Local Netlify folder
+.netlify

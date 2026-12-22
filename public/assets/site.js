@@ -32,10 +32,10 @@ contactForm.addEventListener('submit', async (event) => {
   formError.classList.add('hidden');
 
   try {
-    const response = await fetch(contactForm.action, {
+    const response = await fetch('/', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams(new FormData(contactForm)),
+      body: new URLSearchParams(new FormData(contactForm)).toString(),
     });
 
     if (!response.ok) {
